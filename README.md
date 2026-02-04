@@ -21,11 +21,11 @@ My name is Jonathan, thanks for checking out my profile! I am an Analytical Chem
 
 ## Skillset
 
-Python: Pandas, Polars, scikit-learn, scipy, numpy, matplotlib, plotly, etc. Lately I've been working on upping my SQL game with DuckDB, sqlite, postgres and working to integrate dbt. My latest project utilises airflow to orchestrate ingestion of pdf documents into a webapp backend for digitisation and analysis. Django was my tool of choice for that implementation.
-
-Presently I am learning javascript with the intention of integrating React into my personal webapp projects in order to provide a modern web experience.
+Python: Pandas, Polars, scikit-learn, scipy, numpy, matplotlib, plotly, etc. Lately I've been working on upping my SQL game with DuckDB, sqlite, postgres, and dbt.
 
 ## Projects
+
+My latest project utilises airflow to orchestrate ingestion of pdf documents into a webapp backend for digitisation and analysis. Django was my tool of choice for that implementation.
 
 ### Wine Wiki
 
@@ -39,4 +39,10 @@ The final architecture utilised Airflow to orchestrate the complex ETL pipline r
 
 As of November 2025 a number of staff at a particular venue utilise Wine Wiki to store their reading and tasting notes, and I'm in the early stages of testing an automated edition updater to ensure the display on the app is always in sync with the current wine list edition.
 
-  ## Database ETL
+### Database ETL
+
+*September - December 2024*
+
+[database_etl](https://github.com/jonathanstathakis/database_etl)
+
+A creatively named python orchestrated pipeline to parse and combine data from several different data sources: Agilent (neé Hewitt-Packard) chromatographic instrument data, an experiment data log Google Sheet and Cellartracker API. Users are given the option to output to a duckdb data warehouse or XArray Dataset. Tools used included duckdb, polars, pandas, xarray, fuzzywuzzy, pathlib, and ipython.
